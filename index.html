@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text To Speech Converter</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <main class="hero">
+
+        <h1>
+            Text To Speech <span>Converter</span>
+        </h1>
+
+        <!-- Text Area -->
+        <textarea id="text" placeholder="Write anything here..." rows="10"></textarea>
+
+        <div class="controls">
+
+            <!-- Voice Select -->
+            <div class="select-wrap">
+                <select id="voiceSelect" aria-label="Select Voice">
+                    <option value="">Loading voices...</option>
+                </select>
+
+                <span class="caret">▾</span>
+            </div>
+
+            <!-- Sliders -->
+            <div class="sliders">
+
+                <label for="rate">
+                    Rate
+                    <input id="rate" type="range" min="0.5" max="2" step="0.1" value="1" />
+                </label>
+
+                <label for="pitch">
+                    Pitch
+                    <input id="pitch" type="range" min="0" max="2" step="0.1" value="1" />
+                </label>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button id="speak" class="primary" type="button">
+                    Listen
+                </button>
+
+                <button id="pause" type="button">
+                    Pause
+                </button>
+
+                <button id="resume" type="button">
+                    Resume
+                </button>
+
+                <button id="stop" type="button">
+                    Stop
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Hint -->
+        <p class="hint">
+            If voices don’t appear, click anywhere on the page or reload it.
+            Some browsers load voices asynchronously.
+        </p>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
